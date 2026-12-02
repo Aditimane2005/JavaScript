@@ -6,6 +6,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>MS Dhoni Fan Page</title>
+
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
@@ -19,7 +21,7 @@
             <li><a href="#statistics">Statistics</a></li>
             <li><a href="#trophy">Trophies</a></li>
             <li><a href="#award">Awards</a></li>
-            <li><a href="#video">Video Gallery</a></li>
+            <li><a href="#Contact & Connect">Contact & Connect</a></li>
             <li><a href="#feedback">Feedback</a></li>
         </ul>
     </nav>
@@ -27,158 +29,251 @@
     <hr>
 
     <!-- Home Section -->
-    <header id="home">
+    
+<header id="home">
 
-        <h1 align="center">MAHENDRA SINGH DHONI</h1>
+    <div class="hero-content">
 
-        <h2 align="center">CAPTAIN COOL</h2>
+        <h1>MAHENDRA SINGH DHONI</h1>
 
-        <div align="center">
-            <img src="./assets/header.jpg"
-                 alt="MS Dhoni"
-                 width="400"
-                 height="300">
-        </div>
+        <h2>THE LEGEND • CAPTAIN COOL</h2>
 
-        <h2 align="center">
-            The Legend of Indian Cricket
-        </h2>
-
-        <p align="center">
-            Welcome to MS Dhoni Fan Page!
+        <p>
+            A Leader. A Legend. An Inspiration.
+            <br>
+            The Man Who Changed Indian Cricket Forever.
         </p>
 
-    </header>
+        <a href="#about" class="hero-btn">Explore More</a>
+
+    </div>
+
+    <div class="hero-image">
+        <img src="./assets/header.jpg" alt="MS Dhoni">
+    </div>
+
+</header>
+
 
     <hr>
 
     <!-- About Section -->
-    <section id="about">
+    
+<section id="about">
 
-        <h1 align="center">About MS Dhoni</h1>
+    <h1>ABOUT THE LEGEND</h1>
+
+    <div class="about-container">
+
+        <h2>Mahendra Singh Dhoni</h2>
 
         <p>
             Mahendra Singh Dhoni was born on 7 July 1981.
-            He is a former Indian international cricketer.
-            He was the captain of the Indian cricket team.
-            He is known as Captain Cool.
+            He is a former Indian international cricketer
+            and one of the greatest captains in cricket history.
         </p>
 
         <p>
-            He is one of the most successful captains
-            in the history of Indian cricket.
+            Known as Captain Cool, Dhoni led India to victory
+            in the 2007 T20 World Cup, 2011 Cricket World Cup
+            and 2013 Champions Trophy.
         </p>
 
-        <a href="https://en.wikipedia.org/wiki/MS_Dhoni">
-            More Information
+        <p>
+            His leadership, calm attitude and finishing skills
+            have inspired millions of cricket fans.
+        </p>
+
+        <a href="https://en.wikipedia.org/wiki/MS_Dhoni"
+           target="_blank" class="about-btn">
+           Read More
         </a>
 
+    </div>
+
+</section>
+
+    
+
+<section id="video">
+
+    <h1>DHONI VIDEO GALLERY</h1>
+
+    <div class="video-container">
+
+        <div class="video-card">
+
+            <h2>MS Dhoni Special Moments</h2>
+
+            <video controls>
+                <source src="./assets/video.mp4" type="video/mp4">
+                Your browser does not support video.
+            </video>
+
+            <p>Memorable moments of Captain Cool.</p>
+
+        </div>
+
+    </div>
+
+</section>
 
 
-    </section>
-
-    <section id="video">
-            <h1 align="center">Video Gallery</h1>
-
-
-        <audio controls muted>
-             <source src="" type="audio/">
-   Your Browser does not support the audio element.
-        </audio>
-   <video width="500" height="300" controls>
-    <source src="assets/video.mp4" type="video/mp4">
-    Your browser does not support the video tag.
-    </video>
 
     </section>
     <hr>
 
     <!-- Image Gallery -->
-    <section id="gallery">
+    
+<section id="gallery">
 
-        
-        <h1 align="center">Image Gallery</h1>
+    <h1>DHONI IMAGE GALLERY</h1>
 
-        <img src="https://documents.iplt20.com/ipl/IPLHeadshot2025/57.png"
-             alt="Dhoni Image 1"
-             width="250"
-             height="250">
+    <div class="gallery-container">
 
-        <img src="https://img.republicworld.com/all_images/ms-dhoni-walking-out-to-bat-for-csk-1751281208792-16_9.webp"
-             alt="Dhoni Image 2"
-             width="250"
-             height="250">
+        <div class="gallery-card">
+            <img src="https://documents.iplt20.com/ipl/IPLHeadshot2025/57.png"
+                 alt="Dhoni CSK">
+            <h3>Captain of CSK</h3>
+        </div>
 
-        <img src="./assets/header.jpg"
-             alt="Dhoni Image 3"
-             width="250"
-             height="250">
+        <div class="gallery-card">
+            <img src="https://img.republicworld.com/all_images/ms-dhoni-walking-out-to-bat-for-csk-1751281208792-16_9.webp"
+                 alt="Dhoni Cricket">
+            <h3>Cricket Legend</h3>
+        </div>
 
-    </section>
+        <div class="gallery-card">
+            <img src="./assets/header.jpg"
+                 alt="Dhoni Portrait">
+            <h3>Captain Cool</h3>
+        </div>
+
+    </div>
+
+</section>
 
     <hr>
 
     <!-- Statistics -->
-    <section id="statistics">
+    
+<section id="statistics">
 
-        <h1 align="center">Career Statistics</h1>
+    <h1>CAREER STATISTICS</h1>
 
-        <h3>Test Cricket</h3>
-        <p>Matches: 90</p>
-        <p>Runs: 4876</p>
+    <div class="stats-container">
 
-        <h3>ODI Cricket</h3>
-        <p>Matches: 350</p>
-        <p>Runs: 10773</p>
+        <div class="stats-card">
+            <h2>TEST CRICKET</h2>
+            <h3>90</h3>
+            <p>Total Matches</p>
+            <h3>4876</h3>
+            <p>Total Runs</p>
+        </div>
 
-        <h3>T20 International</h3>
-        <p>Matches: 98</p>
-        <p>Runs: 1617</p>
+        <div class="stats-card">
+            <h2>ODI CRICKET</h2>
+            <h3>350</h3>
+            <p>Total Matches</p>
+            <h3>10773</h3>
+            <p>Total Runs</p>
+        </div>
 
-    </section>
+        <div class="stats-card">
+            <h2>T20 INTERNATIONAL</h2>
+            <h3>98</h3>
+            <p>Total Matches</p>
+            <h3>1617</h3>
+            <p>Total Runs</p>
+        </div>
+
+    </div>
+
+</section>
+
 
     <hr>
 
     <!-- Trophies -->
-    <section id="trophy">
+    
+<section id="trophy">
 
-        <h1 align="center">Trophies</h1>
+    <h1>🏆 TROPHIES & ACHIEVEMENTS</h1>
 
-        <ol>
-            <li>ICC T20 World Cup - 2007</li>
-            <li>ICC Cricket World Cup - 2011</li>
-            <li>ICC Champions Trophy - 2013</li>
-            <li>Asia Cup - 2010</li>
-            <li>Asia Cup - 2016</li>
-        </ol>
+    <div class="trophy-container">
 
-        <h3>IPL Trophies</h3>
+        <div class="trophy-card">
+            <h2>🏆</h2>
+            <h3>T20 World Cup</h3>
+            <p>2007</p>
+        </div>
 
-        <ul>
-            <li>IPL 2010</li>
-            <li>IPL 2011</li>
-            <li>IPL 2018</li>
-            <li>IPL 2021</li>
-            <li>IPL 2023</li>
-        </ul>
+        <div class="trophy-card">
+            <h2>🏆</h2>
+            <h3>Cricket World Cup</h3>
+            <p>2011</p>
+        </div>
 
-    </section>
+        <div class="trophy-card">
+            <h2>🏆</h2>
+            <h3>Champions Trophy</h3>
+            <p>2013</p>
+        </div>
+
+        <div class="trophy-card">
+            <h2>🏆</h2>
+            <h3>Asia Cup</h3>
+            <p>2010 & 2016</p>
+        </div>
+
+        <div class="trophy-card">
+            <h2>🏆</h2>
+            <h3>IPL Champion</h3>
+            <p>2010, 2011, 2018, 2021, 2023</p>
+        </div>
+
+    </div>
+
+</section>
+
 
     <hr>
 
-    <!-- Awards -->
-    <section id="award">
+   
+<section id="award">
 
-        <h1 align="center">Awards</h1>
+    <h1>AWARDS & HONOURS</h1>
 
-        <ul>
-            <li>Padma Shri - 2009</li>
-            <li>Major Dhyan Chand Khel Ratna - 2008</li>
-            <li>Padma Bhushan - 2018</li>
-            <li>ICC ODI Player of the Year - 2008</li>
-        </ul>
+    <div class="award-container">
 
-    </section>
+        <div class="award-card">
+            <h2>🥇</h2>
+            <h3>Major Dhyan Chand Khel Ratna</h3>
+            <p>2008</p>
+        </div>
+
+        <div class="award-card">
+            <h2>🏅</h2>
+            <h3>Padma Shri</h3>
+            <p>2009</p>
+        </div>
+
+        <div class="award-card">
+            <h2>🏅</h2>
+            <h3>Padma Bhushan</h3>
+            <p>2018</p>
+        </div>
+
+        <div class="award-card">
+            <h2>🏆</h2>
+            <h3>ICC ODI Player of the Year</h3>
+            <p>2008</p>
+        </div>
+
+    </div>
+
+</section>
+
 
     <hr>
 
@@ -186,73 +281,90 @@
     <hr>
 
     <!-- Feedback Form -->
-    <section id="feedback">
+    
+<section id="feedback">
 
-        <h1 align="center">Fan Feedback</h1>
+    <h1>SHARE YOUR FEEDBACK</h1>
+
+    <div class="form-container">
 
         <form>
 
-            <label>Enter Your Name:</label>
-            <input type="text" placeholder="Your Name">
+            <label>Enter Your Name</label>
+            <input type="text" placeholder="Your Name" required>
 
-            <br><br>
+            <label>Enter Your Email</label>
+            <input type="email" placeholder="Your Email" required>
 
-            <label>Enter Your Email:</label>
-            <input type="email" placeholder="Your Email">
+            <label>Favourite Dhoni Moment</label>
 
-            <br><br>
-
-            <label>Favourite Dhoni Moment:</label>
-
-            <select>
+            <select required>
+                <option value="">Select Your Favourite Moment</option>
                 <option>2011 World Cup</option>
                 <option>2007 T20 World Cup</option>
                 <option>2013 Champions Trophy</option>
                 <option>IPL Victory</option>
             </select>
 
-            <br><br>
+            <label>Your Message</label>
 
-            <label>Your Message:</label>
+            <textarea rows="5"
+            placeholder="Write your message..."></textarea>
 
-            <br>
-
-            <textarea rows="5" cols="30"></textarea>
-
-            <br><br>
-
-            <input type="submit" value="Submit">
-            <input type="reset" value="Reset">
+            <button type="submit">Submit Feedback</button>
 
         </form>
 
-    </section>
+    </div>
+
+</section>
 
     <hr>
 
-    <section>
-        <h2 align="center">Contact MS Dhoni</h2>
-        <div align="center">
-            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3792.5126311241333!2d73.37778866281715!3d18.094103226026814!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be82b8fd0e75791%3A0x5d8931487761da3f!2sM%20S%20Dhoni%20villa!5e0!3m2!1sen!2sin!4v1796132737486!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin">
+   
+<section id="contact">
 
-            </iframe>
+    <h1>CONTACT & CONNECT</h1>
 
-            
-        </div>
-    </section>
+    <div class="contact-container">
+
+        <h2>MS Dhoni - Captain Cool</h2>
+
+        <p>
+            Thank you for visiting this tribute page.
+        </p>
+
+        <p>
+            Celebrating the journey of a cricket legend.
+        </p>
+
+        <a href="https://en.wikipedia.org/wiki/MS_Dhoni"
+           target="_blank">
+           Know More About Dhoni
+        </a>
+
+    </div>
+
+</section>
+
 
     <!-- Footer -->
-    <footer align="center">
+    
+<footer>
 
-        <h2>Thank You For Visiting!</h2>
+    <h2>MS DHONI - THE LEGEND</h2>
 
-        <p>MS Dhoni - The Legend</p>
+    <p>A Leader. A Legend. An Inspiration.</p>
 
-        <a href="#home">Back To Top</a>
+    <a href="#home">Back To Top ↑</a>
 
-        <p>Copyright &copy; 2026 MSD Fan Page</p>
+    <hr>
 
-    </footer>
+    <p>Copyright &copy; 2026 MS Dhoni Tribute Page.</p>
+
+    <p>Created with ❤️ by Aditi Mane</p>
+
+</footer>
 
 </body>
 </html>
