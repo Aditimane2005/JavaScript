@@ -2,39 +2,77 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aditi Mane</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Home | Aditi Mane</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <nav>
-        <div>
-            <ul>
-                <li>
-                    <a href="#home">HOME</a>
-                </li>
 
-                <li>
-                    <a href="#projects">PROJECTS</a>
-                </li>
+<!-- Navigation Bar -->
+<header>
+    <nav class="navbar">
 
-                <li>
-                    <a href="#certifications">CERTI And ACHIEV</a>
-                </li>
+        <!-- Website Logo -->
+        <a href="index.html" class="logo">Aditi<span>Mane</span></a>
 
-                <li>
-                    <a href="#skills">SKILLS</a>
-                </li>
+        <!-- Navigation Links -->
+        <ul class="nav-links">
+            <li><a class="active" href="index.html">Home</a></li>
+            <li><a href="aboutme.html">About Me</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contactme.html">Contact Me</a></li>
+        </ul>
 
-                <li>
-                    <a href="#about">ABOUT ME</a>
-                </li>
-
-                <li>
-                    <a href="#contact">CONTACT</a>
-                </li>
-
-            </ul>
-        </div>
     </nav>
+</header>
+
+<!-- Home Section -->
+<section class="hero" id="home">
+
+    <div class="hero-text">
+        <p>Hello, I'm</p>
+        <h1>Aditi Mane</h1>
+        <h3>Python Full Stack Learner</h3>
+        <p>
+            I am a Computer Science graduate (BCS) currently pursuing MCS.
+            I enjoy software development and web technologies,
+            and I learn best by building practical projects.
+        </p>
+        <a href="projects.html" class="btn">View My Projects</a>
+        <a href="contactme.html" class="btn">Contact Me</a>
+    </div>
+
+    <!-- Photo (put photo.jpg in the same folder) -->
+    <div class="photo">
+        AM
+    </div>
+
+</section>
+
+<main>
+
+    <!-- Number Boxes -->
+    <div class="stats">
+        <div class="stat"><b>1</b>Degree completed (BCS)</div>
+        <div class="stat"><b>2</b>Trainings</div>
+        <div class="stat"><b>2</b>Programming languages</div>
+    </div>
+
+    <!-- Links to other pages -->
+    <h2>Explore my portfolio</h2>
+    <div class="grid">
+        <a class="card" href="aboutme.html"><h3>About Me</h3><p>My education and what I enjoy.</p></a>
+        <a class="card" href="skills.html"><h3>Skills</h3><p>Technologies and tools I work with.</p></a>
+        <a class="card" href="projects.html"><h3>Projects</h3><p>Things I have built so far.</p></a>
+    </div>
+
+</main>
+
+<!-- Footer -->
+<footer>
+    &copy; 2026 Aditi Mane
+</footer>
+
 </body>
 </html>
