@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="login()">LOGIN</button>
+    <button onclick="allRemoved()">Surpeice</button>
+    <h1 id="heading">Hello Students</h1>
+    <button onclick="changeHeading()">Change Heading</button>
+    <h2>Welcome <span id="user"></span></h2>
+    <hr>
+    <label for="">User Name <sup>*</sup></label>
+    <input type="text" id="name">
+    <label for="">Age</label>
+    <input type="number" id="age">
+    <button onclick="getData()">Get Data</button>
+    <p id="msg"></p>
+    <hr>
+
+    <pre>
+        output
+        1.console.log("1")// only for developers
+        2.alert()
+        3.document.write("override") //only for developers
+        4.by selecting elements
+
+        input 
+        1.imput element 
+        2.prompt()
+
+        output
+    </pre>
+    <script>
+        function getData(){
+          name1 = document.getElementById('name').value
+          age = document.getElementById('age').value
+          console.log(name1, age)
+          document.getElementById('msg').textContent = 'Your name is ${name1} . Your age is ${age}'
+
+        }
+    </script>
+    
+
+<script>
+    console.log("111111")
+   // alert("Hello From Alert")
+   function login(){
+    alert("Login Successfull")
+   }
+   function allRemoved(){
+   document.write("Hello from doc write")
+   }
+   function changeHeading(){
+   document.getElementById("heading").textContent = "Welcome To JS"
+   }
+
+     userName = prompt("Enter Your Name")
+     console.log(userName)
+     document.getElementById("user").textContent = userName
+</script>
+
+
+    <script src="./firstProg.js"></script>
+</body>
+</html>
