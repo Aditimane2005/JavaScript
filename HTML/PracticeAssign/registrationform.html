@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        background-color: #f2f2f2;
+        font-family: Arial, sans-serif;
+    }
+
+    .container {
+    width: 500px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px gray;
+       }
+
+   h1 {
+    text-align: center;
+    margin-bottom: 15px;
+    color: #333;
+  }
+
+  .container p {
+    margin-bottom: 20px;
+    color: #555;
+    }
+
+    input {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+}
+   label {
+    font-weight: bold;
+    color: #333;
+    display: block;
+    margin-top: 10px;
+}
+
+    button {
+    width: 100%;
+    padding: 12px;
+    background-color: #04AA6D;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+   button:hover {
+    background-color: #03945e;
+}
+
+  a {
+    color: dodgerblue;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+</style>
+</head>
+<body>
+    
+    <div class="container">
+
+    <h1>Register</h1>
+
+    <p align="center">Kindly fill in this form to register.</p>
+
+    <label for="username">Username:</label>
+    <input type="text" id="username" placeholder="Enter Username">
+
+    <br><br>
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" placeholder="Enter Email">
+
+    <br><br>
+
+    <label for="password">Password:</label>
+     <input type="password" id="password" placeholder="Enter Password">
+
+     <br><br>
+
+    <label for="repeatPassword">Repeat Password:</label>
+    <input type="password" id="repeatPassword" placeholder="Repeat Password">
+
+    <br><br>
+
+    <button type="submit">Register</button>
+    <br><br>
+
+      <p>Already have an account?
+      <a href="#">Log in</a>
+      </p>
+
+</div>
+</body>
+</html>

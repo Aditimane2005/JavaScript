@@ -1,74 +1,167 @@
-// ===== 1. MOBILE MENU: button dabla ki menu ughadto / band hoto =====
-var menuBtn = document.querySelector(".menu-btn");
-var menu = document.querySelector(".nav-links");
-menuBtn.onclick = function () {
-  menu.classList.toggle("open");
-};
+(function () {
 
-// ===== 2. SCROLL ANIMATION: khali yetana elements hallu hallu distat =====
-var fadeItems = document.querySelectorAll(".fade");
-var bars = document.querySelectorAll(".bar span");
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-// aadhi sagle elements lapvto
-for (var i = 0; i < fadeItems.length; i++) {
-  fadeItems[i].classList.add("before");
-}
 
-function checkScroll() {
-  var screenBottom = window.innerHeight - 60;
+  // ===== 1. MOBILE MENU =====
+  var tg = document.querySelector('.nav-toggle'), links = document.querySelector('.nav-links');
 
-  // fade elements
-  for (var i = 0; i < fadeItems.length; i++) {
-    if (fadeItems[i].getBoundingClientRect().top < screenBottom) {
-      fadeItems[i].classList.remove("before");
-    }
+  if (tg) {
+    tg.addEventListener('click', function () {
+      var open = links.classList.toggle('open');   
+      tg.setAttribute('aria-expanded', open);
+    });
   }
-  // skill bars bharto
-  for (var j = 0; j < bars.length; j++) {
-    if (bars[j].getBoundingClientRect().top < screenBottom) {
-      bars[j].style.width = bars[j].getAttribute("data-width");
-    }
+
+
+  // ===== 2. MENU BAR VAR SHADOW =====
+  var header = document.querySelector('header');
+
+  function onScroll() {
+    header.classList.toggle('scrolled', window.scrollY > 10);
   }
-}
-window.addEventListener("scroll", checkScroll);
-window.addEventListener("load", checkScroll);
+  onScroll();
+  window.addEventListener('scroll', onScroll);
 
-// ===== 3. TYPING EFFECT (fakt home page var) =====
-var typing = document.querySelector(".typing");
-if (typing) {
-  var roles = typing.getAttribute("data-roles").split("|");
-  var roleNo = 0;     // konta role chalu ahe
-  var letterNo = 0;   // kiti akshare dakhavli
-  var deleting = false;
 
-  setInterval(function () {
-    var word = roles[roleNo];
-    typing.textContent = word.substring(0, letterNo);
+  // ===== 3. SCROLL ANIMATION + SKILL BARS =====
+  var items = document.querySelectorAll('.reveal, .bar');
 
-    if (deleting == false) {
-      letterNo++;
-      if (letterNo > word.length + 15) { deleting = true; }  // thoda thamb
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (e.isIntersecting) {                  // screen var ala ka?
+          e.target.classList.add('show');
+          if (e.target.classList.contains('bar')) {
+            countPercent(e.target);             
+          }
+          io.unobserve(e.target);                
+        }
+      });
+    }, { threshold: 0.15 });                   
+
+    items.forEach(function (el) { io.observe(el); });
+
+    if (!reduce) {
+      document.querySelectorAll('.bar').forEach(function (bar) {
+        bar.previousElementSibling.lastElementChild.textContent = '0%';
+      });
+    }
+  } else {
+    items.forEach(function (el) { el.classList.add('show'); });
+  }
+
+
+  // NAVIN: Skill chi percentage 0 pasun ti paryant vadhavto (Skills page)
+  function countPercent(bar) {
+    if (reduce) return;                        
+
+    var label = bar.previousElementSibling.lastElementChild; 
+    var end = parseInt(bar.style.getPropertyValue('--w')); 
+    var now = 0;
+
+    var timer = setInterval(function () {
+      now++;
+      label.textContent = now + '%';
+      if (now >= end) { clearInterval(timer); }
+    }, 1400 / end);                              
+  }
+
+
+  // ===== 4. TYPING EFFECT (Home page) =====
+  var ty = document.querySelector('.typing');
+
+  if (ty) {
+    var roles = ty.getAttribute('data-roles').split('|');  
+    var i = 0;      
+    var j = 0;     
+    var del = false;  
+
+    if (reduce) {
+      ty.textContent = roles[0];                
     } else {
-      letterNo--;
-      if (letterNo == 0) {
-        deleting = false;
-        roleNo = (roleNo + 1) % roles.length;  // pudcha role
-      }
+      (function tick() {
+        var w = roles[i];
+        ty.textContent = w.substring(0, j);      
+        if (!del && j < w.length) {              
+          j++;
+          setTimeout(tick, 90);
+        } else if (!del) {                     
+          del = true;
+          setTimeout(tick, 1400);
+        } else if (j > 0) {                      
+          j--;
+          setTimeout(tick, 45);
+        } else {                              
+          del = false;
+          i = (i + 1) % roles.length;
+          setTimeout(tick, 300);
+        }
+      })();
     }
-  }, 100);
-}
+  }
 
-// ===== 4. NUMBER COUNTER (fakt home page var): 0 pasun number vadhto =====
-var counters = document.querySelectorAll(".count");
-for (var k = 0; k < counters.length; k++) {
-  countUp(counters[k]);
-}
-function countUp(box) {
-  var end = Number(box.getAttribute("data-count"));
-  var now = 0;
-  var timer = setInterval(function () {
-    now++;
-    box.textContent = now + "+";
-    if (now >= end) { clearInterval(timer); }
-  }, 400);
-}
+
+  // ===== 5. NUMBER COUNTER (Home page) =====
+  var counters = document.querySelectorAll('.count');
+
+  function run(el) {
+    var end = +el.getAttribute('data-count');
+
+    if (reduce) {
+      el.textContent = end + '+';
+      return;
+    }
+
+    var start = null;
+    function step(t) {
+      if (!start) start = t;
+      var p = Math.min((t - start) / 1200, 1);   // p = 0 pasun 1 (1.2 second)
+      el.textContent = Math.floor(p * end) + (p === 1 ? '+' : '');
+      if (p < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+
+  if ('IntersectionObserver' in window) {
+    var co = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (e.isIntersecting) {
+          run(e.target);
+          co.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.5 });
+
+    counters.forEach(function (c) { co.observe(c); });
+  } else {
+    counters.forEach(run);
+  }
+
+
+  // ===== 6. SCROLL PROGRESS LINE (NAVIN) =====
+  var progress = document.querySelector('.progress');
+
+  function updateProgress() {
+    var total = document.documentElement.scrollHeight - window.innerHeight;  // kiti scroll karta yeil
+    var percent = total > 0 ? (window.scrollY / total) * 100 : 0;
+    progress.style.width = percent + '%';
+  }
+  updateProgress();
+  window.addEventListener('scroll', updateProgress);
+
+
+  // ===== 7. BACK TO TOP BUTTON (NAVIN) =====
+  var toTop = document.querySelector('.to-top');
+
+  function showToTop() {
+    toTop.classList.toggle('visible', window.scrollY > 400);
+  }
+  showToTop();
+  window.addEventListener('scroll', showToTop);
+
+  toTop.addEventListener('click', function () {
+    window.scrollTo({ top: 0 });                 // smooth scroll CSS (html) madhun yeto
+  });
+
+})();

@@ -1,75 +1,155 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Projects | Aditi Mane</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+
+    <!-- Design file -->
     <link rel="stylesheet" href="style.css">
+
+    <script>document.documentElement.classList.add('js')</script>
+
+    <script src="script.js" defer></script>
 </head>
+
 <body>
 
-<!-- Navigation Bar -->
-<header>
-    <nav class="navbar">
+    <div class="progress"></div>
 
-        <!-- Website Logo -->
-        <a href="index.html" class="logo">Aditi<span>Mane</span></a>
+    <!--  MENU  -->
+    <header>
+        <div class="nav">
 
-        <!-- Navigation Links -->
-        <ul class="nav-links">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="aboutme.html">About Me</a></li>
-            <li><a href="skills.html">Skills</a></li>
-            <li><a class="active" href="projects.html">Projects</a></li>
-            <li><a href="contactme.html">Contact Me</a></li>
-        </ul>
+            <!-- Logo -->
+            <a class="logo" href="index.html">Aditi<span>Mane</span></a>
 
-    </nav>
-</header>
+            <button class="nav-toggle" aria-expanded="false" aria-label="Menu">Menu</button>
 
-<!-- Page Title -->
-<div class="page-title">
-    <h1>Projects</h1>
-    <p>Some things I have built</p>
-</div>
+            <!-- Pages  links -->
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="aboutme.html">About Me</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a class="active" href="projects.html">Projects</a></li>
+                <li><a href="contactme.html">Contact Me</a></li>
+            </ul>
 
-<main>
-
-    <div class="grid">
-
-        <div class="card">
-            <h3>Personal Portfolio Website</h3>
-            <p>My portfolio built with HTML and CSS.</p>
-            <span class="tag">HTML</span>
-            <span class="tag">CSS</span>
-            <br><br>
-            <a class="btn" href="index.html">View project</a>
         </div>
+    </header>
 
-        <div class="card">
-            <h3>Python Full Stack Project</h3>
-            <p>Project from my Python Full Stack course. Add the title and a short description here.</p>
-            <span class="tag">Python</span>
-            <br><br>
-            <a class="btn" href="#">Coming soon</a>
+
+    <!--  PAGE TITLE-->
+    <div class="banner">
+        <div class="blob"></div>
+        <div class="in">
+            <h1>Projects</h1>
+            <p>Some things I have built</p>
         </div>
-
-        <div class="card">
-            <h3>Your Next Project</h3>
-            <p>Add your project name and what it does here.</p>
-            <span class="tag">Java</span>
-            <br><br>
-            <a class="btn" href="#">Coming soon</a>
-        </div>
-
     </div>
 
-</main>
 
-<!-- Footer -->
-<footer>
-    &copy; 2026 Aditi Mane
-</footer>
+    <main>
+        <div class="grid">
+
+            <!--  PROJECT 1-->
+            <div class="card project reveal">
+
+                <div class="thumb">
+                    <span class="thumb-no">01</span>
+                    <div class="mock">
+                        <div class="mock-top"><i></i><i></i><i></i></div>
+                        <div class="mock-line"></div>
+                        <div class="mock-line short"></div>
+                        <div class="mock-line"></div>
+                    </div>
+                </div>
+
+                <!-- Khali text -->
+                <div class="project-body">
+                    <h3>Personal Portfolio Website</h3>
+                    <p>My first project: a multi-page portfolio website with Home, About Me, Skills, Projects and Contact pages. It shows my education, skills and projects in one place. I used HTML for the structure, CSS for the design and layout, and JavaScript for small animations like the typing effect and scroll effects. The site is responsive, so it works on both mobile and desktop.</p>
+
+                    <div class="project-foot">
+                        <span class="tag">HTML</span>
+                        <span class="tag">CSS</span>
+                        <span class="tag">JavaScript</span>
+                        <a class="btn project-btn" href="index.html">View project <span>&rarr;</span></a>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- ===== PROJECT 2 ===== -->
+            <div class="card project reveal d1">
+
+                <div class="thumb">
+                    <span class="thumb-no">02</span>
+                    <div class="mock">
+                        <div class="mock-top"><i></i><i></i><i></i></div>
+                        <div class="mock-line"></div>
+                        <div class="mock-line short"></div>
+                        <div class="mock-line"></div>
+                    </div>
+                </div>
+
+                <div class="project-body">
+                    <h3>Natural Ice Cream Clone</h3>
+                    <p>A clone of the Natural Ice Cream website, made to practice building a real-world layout. I used Bootstrap's grid system, navbar and cards to make the page responsive on different screen sizes, and added my own CSS for colours, spacing and hover effects. This project helped me understand how a framework like Bootstrap speeds up web design.</p>
+
+                    <div class="project-foot">
+                        <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Bootstrap</span>
+                    <!-- Ithe tujhya project chi link (GitHub / live link) tak -->
+                        <a class="btn project-btn" href="#">View project <span>&rarr;</span></a>
+                    </div>
+                </div>
+
+            </div>
+
+            <!--  PROJECT 3-->
+            <div class="card project reveal d2">
+
+                <!-- Upar cha rangit dabba -->
+                <div class="thumb">
+                    <span class="thumb-no">03</span>
+                    <div class="mock">
+                        <div class="mock-top"><i></i><i></i><i></i></div>
+                        <div class="mock-line"></div>
+                        <div class="mock-line short"></div>
+                        <div class="mock-line"></div>
+                    </div>
+                </div>
+
+                
+                <div class="project-body">
+                    <h3>MS Dhoni Tribute Page</h3>
+                    <p>A tribute page dedicated to cricketer MS Dhoni, built using only HTML and CSS. It presents his journey and achievements in a clean, well-organised layout with headings, images and styled sections. I made this project to practise the basics: semantic HTML, CSS layout and typography.</p>
+
+                    <div class="project-foot">
+                        <span class="tag">HTML</span>
+                        <span class="tag">CSS</span>
+                        <a class="btn project-btn" href="#">View project <span>&rarr;</span></a>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </main>
+
+
+    <!-- FOOTER  -->
+    <footer>&copy; 2026 Aditi Mane &middot; Made with HTML, CSS &amp; JavaScript</footer>
+
+    <!-- BACK TO TOP BUTTON-->
+    <button class="to-top" aria-label="Back to top">&uarr;</button>
 
 </body>
+
 </html>

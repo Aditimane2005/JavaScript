@@ -1,92 +1,133 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>About Me | Aditi Mane</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="style.css">
+
+    <script>document.documentElement.classList.add('js')</script>
+
+    <script src="script.js" defer></script>
 </head>
+
 <body>
 
-<!-- Navigation Bar -->
-<header>
-    <nav class="navbar">
+    <div class="progress"></div>
 
-        <!-- Website Logo -->
-        <a href="index.html" class="logo">Aditi<span>Mane</span></a>
+    <!--  MENU BAR  -->
+    <header>
+        <div class="nav">
 
-        <!-- Navigation Links -->
-        <ul class="nav-links">
-            <li><a href="index.html">Home</a></li>
-            <li><a class="active" href="aboutme.html">About Me</a></li>
-            <li><a href="skills.html">Skills</a></li>
-            <li><a href="projects.html">Projects</a></li>
-            <li><a href="contactme.html">Contact Me</a></li>
-        </ul>
+            <!-- Logo -->
+            <a class="logo" href="index.html">Aditi<span>Mane</span></a>
 
-    </nav>
-</header>
+            <button class="nav-toggle" aria-expanded="false" aria-label="Menu">Menu</button>
 
-<!-- Page Title -->
-<div class="page-title">
-    <h1>About Me</h1>
-    <p>A little about who I am</p>
-</div>
+            <!-- Pages  links -->
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a class="active" href="aboutme.html">About Me</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="contactme.html">Contact Me</a></li>
+            </ul>
 
-<main>
-
-    <!-- Introduction -->
-    <section>
-        <h2>Hi, I'm Aditi</h2>
-        <p>I am a Computer Science graduate who completed BCS and is now pursuing MCS (Master's in Computer Science). I am interested in software development and web technologies.</p>
-        <p>I am currently learning Python Full Stack Development and I am familiar with Core Java. I have also completed Software Testing training, and I like to learn by building practical projects.</p>
-        <p><b>Goal:</b> to become a skilled Software Developer.</p>
-    </section>
-
-    <!-- Education -->
-    <section>
-        <h2>Education &amp; Training</h2>
-
-        <div class="item">
-            <small>Pursuing</small>
-            <h3>MCS - Master of Computer Science</h3>
-            <p>YOUR COLLEGE / UNIVERSITY</p>
         </div>
+    </header>
 
-        <div class="item">
-            <small>Ongoing</small>
-            <h3>Python Full Stack Development</h3>
-            <p>INSTITUTE NAME</p>
+
+    <!-- PAGE TITLE -->
+    <div class="banner">
+        <div class="blob"></div>
+        <div class="in">
+            <h1>About Me</h1>
+            <p>A little about who I am</p>
         </div>
+    </div>
 
-        <div class="item">
-            <small>Completed</small>
-            <h3>Software Testing Training</h3>
-            <p>INSTITUTE NAME</p>
-        </div>
 
-        <div class="item">
-            <small>Completed</small>
-            <h3>BCS - Bachelor of Computer Science</h3>
-            <p>YOUR COLLEGE / UNIVERSITY - CGPA / Percentage</p>
-        </div>
-    </section>
+    <main>
 
-    <!-- Interests -->
-    <section>
-        <h2>Interests</h2>
-        <span class="tag">Software Development</span>
-        <span class="tag">Web Technologies</span>
-        <span class="tag">Software Testing</span>
-        <span class="tag">Learning by Building</span>
-    </section>
+        <section class="about-grid">
 
-</main>
+            <!-- Photo -->
+            <div class="reveal">
+                <div class="photo-wrap">
+                    <div class="photo">AM<img src="photo.jpg" alt="Photo of Aditi Mane" onerror="this.remove()"></div>
+                </div>
+            </div>
 
-<!-- Footer -->
-<footer>
-    &copy; 2026 Aditi Mane
-</footer>
+            <!-- Text -->
+            <div class="txt reveal d1">
+                <h2>Hi, I'm Aditi</h2>
+                <p>I am a Computer Science graduate who completed BCS and is now pursuing MCS (Master's in Computer Science). I am interested in software development and web technologies.</p>
+                <p>I am currently learning Python Full Stack Development and I am familiar with Core Java. I have also completed Software Testing training, and I like to learn by building practical projects.</p>
+                <p><b>Goal:</b> to become a skilled Software Developer.</p>
+                <a class="btn" href="contactme.html">Let's talk</a>
+            </div>
+
+        </section>
+
+
+        <!--  EDUCATION & TRAINING (timeline)  -->
+        <section>
+            <h2 class="reveal">Education & Training</h2>
+
+            <div class="timeline">
+
+                <div class="t-item reveal">
+                    <small>Pursuing</small>
+                    <h3>MCS - Master of Computer Science</h3>
+                    <p>SAVITRIBAI PHULE UNIVERSITY</p>
+                </div>
+
+                <div class="t-item reveal">
+                    <small>Ongoing</small>
+                    <h3>Python Full Stack Development</h3>
+                    <p>WISDOM SPROUTS IT TRAINING HUB</p>
+                </div>
+
+                <div class="t-item reveal">
+                    <small>Completed</small>
+                    <h3>Software Testing Training</h3>
+                </div>
+
+                <div class="t-item reveal">
+                    <small>Completed</small>
+                    <h3>BCS - Bachelor of Computer Science</h3>
+                    <p>SADGURU GADAGE MAHARAJ COLLEGE, KARAD </p>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!--INTERESTS -->
+        <section class="reveal">
+            <h2>Interests</h2>
+            <span class="tag">Software Development</span>
+            <span class="tag">Web Technologies</span>
+            <span class="tag">Software Testing</span>
+            <span class="tag">Learning by Building</span>
+        </section>
+
+    </main>
+
+
+    <!-- ===== FOOTER ===== -->
+    <footer>&copy; 2026 Aditi Mane &middot; Made with HTML, CSS &amp; JavaScript</footer>
+
+    <!-- ===== BACK TO TOP BUTTON ===== -->
+    <button class="to-top" aria-label="Back to top">&uarr;</button>
 
 </body>
+
 </html>

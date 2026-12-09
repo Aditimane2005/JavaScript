@@ -1,78 +1,129 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Home | Aditi Mane</title>
+
+    <!-- Google Fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+
+    
     <link rel="stylesheet" href="style.css">
+
+   
+    <script>document.documentElement.classList.add('js')</script>
+
+  
+    <script src="script.js" defer></script>
 </head>
+
 <body>
 
-<!-- Navigation Bar -->
-<header>
-    <nav class="navbar">
+    <div class="progress"></div>
 
-        <!-- Website Logo -->
-        <a href="index.html" class="logo">Aditi<span>Mane</span></a>
+    <!-- MENU BAR -->
+    <header>
+        <div class="nav">
 
-        <!-- Navigation Links -->
-        <ul class="nav-links">
-            <li><a class="active" href="index.html">Home</a></li>
-            <li><a href="aboutme.html">About Me</a></li>
-            <li><a href="skills.html">Skills</a></li>
-            <li><a href="projects.html">Projects</a></li>
-            <li><a href="contactme.html">Contact Me</a></li>
-        </ul>
+            <!-- Logo -->
+            <a class="logo" href="index.html">Aditi<span>Mane</span></a>
 
-    </nav>
-</header>
+            <!-- Mobile var dista ha Menu button -->
+            <button class="nav-toggle" aria-expanded="false" aria-label="Menu">Menu</button>
 
-<!-- Home Section -->
-<section class="hero" id="home">
+            <!-- Pages  links -->
+            <ul class="nav-links">
+                <li><a class="active" href="index.html">Home</a></li>
+                <li><a href="aboutme.html">About Me</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="contactme.html">Contact Me</a></li>
+            </ul>
 
-    <div class="hero-text">
-        <p>Hello, I'm</p>
-        <h1>Aditi Mane</h1>
-        <h3>Python Full Stack Learner</h3>
-        <p>
-            I am a Computer Science graduate (BCS) currently pursuing MCS.
-            I enjoy software development and web technologies,
-            and I learn best by building practical projects.
-        </p>
-        <a href="projects.html" class="btn">View My Projects</a>
-        <a href="contactme.html" class="btn">Contact Me</a>
+        </div>
+    </header>
+
+
+    <!-- HERO SECTION  -->
+    <div class="hero">
+
+        
+        <div class="blob b1"></div>
+        <div class="blob b2"></div>
+        <div class="blob b3"></div>
+
+        <div class="hero-inner">
+
+            <div class="hero-text">
+                <div style="color:#b3b8e0">Hello, I'm</div>
+                <h1>Aditi <em>Mane</em></h1>
+
+                <div class="role">
+                    <span class="typing" data-roles="Python Full Stack Learner|MCS Student|Aspiring Software Developer|Web Technologies Enthusiast"></span>
+                </div>
+
+                <p>Computer Science graduate (BCS) currently pursuing MCS. I enjoy software development and web technologies, and I learn best by building practical projects.</p>
+
+                <!-- Buttons -->
+                <a class="btn" href="projects.html">View my projects</a>
+                <a class="btn alt" href="contactme.html">Contact me</a>
+            </div>
+
+            <!-- Right side: photo + floating chips -->
+            <div class="photo-wrap">
+                <div class="photo">AM<img src="photo.jpg" alt="Photo of Aditi Mane" onerror="this.remove()"></div>
+                <span class="chip c1">Python</span>
+                <span class="chip c2">Java</span>
+                <span class="chip c3">Full Stack</span>
+            </div>
+
+        </div>
     </div>
 
-    <!-- Photo (put photo.jpg in the same folder) -->
-    <div class="photo">
-        AM
-    </div>
 
-</section>
+    <main>
 
-<main>
+        <div class="stats">
+            <div class="stat reveal"><b class="count" data-count="1">0</b><span>Degree completed (BCS)</span></div>
+            <div class="stat reveal d1"><b class="count" data-count="2">0</b><span>Trainings</span></div>
+            <div class="stat reveal d2"><b class="count" data-count="2">0</b><span>Programming languages</span></div>
+        </div>
 
-    <!-- Number Boxes -->
-    <div class="stats">
-        <div class="stat"><b>1</b>Degree completed (BCS)</div>
-        <div class="stat"><b>2</b>Trainings</div>
-        <div class="stat"><b>2</b>Programming languages</div>
-    </div>
+        <!-- ===== LINKS TO OTHER PAGES ===== -->
+        <section style="margin-top:60px">
+            <h2 class="reveal">Explore my portfolio</h2>
 
-    <!-- Links to other pages -->
-    <h2>Explore my portfolio</h2>
-    <div class="grid">
-        <a class="card" href="aboutme.html"><h3>About Me</h3><p>My education and what I enjoy.</p></a>
-        <a class="card" href="skills.html"><h3>Skills</h3><p>Technologies and tools I work with.</p></a>
-        <a class="card" href="projects.html"><h3>Projects</h3><p>Things I have built so far.</p></a>
-    </div>
+            <div class="grid">
+                <a class="card reveal" href="aboutme.html" style="text-decoration:none">
+                    <h3>About Me</h3>
+                    <p>My education and what I enjoy.</p>
+                </a>
 
-</main>
+                <a class="card reveal d1" href="skills.html" style="text-decoration:none">
+                    <h3>Skills</h3>
+                    <p>Technologies and tools I work with.</p>
+                </a>
 
-<!-- Footer -->
-<footer>
-    &copy; 2026 Aditi Mane
-</footer>
+                <a class="card reveal d2" href="projects.html" style="text-decoration:none">
+                    <h3>Projects</h3>
+                    <p>Things I have built so far.</p>
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- ===== FOOTER ===== -->
+    <footer>&copy; 2026 Aditi Mane &middot; Made with HTML, CSS &amp; JavaScript</footer>
+
+    <!-- ===== BACK TO TOP BUTTON ===== -->
+    <button class="to-top" aria-label="Back to top">&uarr;</button>
 
 </body>
+
 </html>

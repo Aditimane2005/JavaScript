@@ -1,76 +1,101 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Contact Me | Aditi Mane</title>
+
+    <!-- Google Fonts  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="style.css">
+
+    <script>document.documentElement.classList.add('js')</script>
+
+    <script src="script.js" defer></script>
 </head>
+
 <body>
 
-<!-- Navigation Bar -->
-<header>
-    <nav class="navbar">
+    <div class="progress"></div>
 
-        <!-- Website Logo -->
-        <a href="index.html" class="logo">Aditi<span>Mane</span></a>
+    <!-- MENU BAR  -->
+    <header>
+        <div class="nav">
 
-        <!-- Navigation Links -->
-        <ul class="nav-links">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="aboutme.html">About Me</a></li>
-            <li><a href="skills.html">Skills</a></li>
-            <li><a href="projects.html">Projects</a></li>
-            <li><a class="active" href="contactme.html">Contact Me</a></li>
-        </ul>
+            <!-- Logo -->
+            <a class="logo" href="index.html">Aditi<span>Mane</span></a>
 
-    </nav>
-</header>
+            <button class="nav-toggle" aria-expanded="false" aria-label="Menu">Menu</button>
 
-<!-- Page Title -->
-<div class="page-title">
-    <h1>Contact Me</h1>
-    <p>Have a question? Write to me.</p>
-</div>
+            <!-- Pages  links -->
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="aboutme.html">About Me</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a class="active" href="contactme.html">Contact Me</a></li>
+            </ul>
 
-<main>
-
-    <div class="grid">
-
-        <!-- My details -->
-        <div class="card">
-            <h2>My details</h2>
-            <p><b>Email:</b> youremail@example.com</p>
-            <p><b>Phone:</b> +91 XXXXX XXXXX</p>
-            <p><b>Location:</b> YOUR CITY, Maharashtra</p>
-            <p><b>LinkedIn:</b> <a href="https://www.linkedin.com/in/aditi-mane-44176034b" target="_blank">linkedin.com/in/aditi-mane-44176034b</a></p>
         </div>
+    </header>
 
-        <!-- Message form -->
-        <div class="card">
-            <h2>Send a message</h2>
-            <form action="mailto:youremail@example.com" method="post" enctype="text/plain">
-                <label>Name</label>
-                <input type="text" name="name" required>
 
-                <label>Email</label>
-                <input type="email" name="email" required>
-
-                <label>Message</label>
-                <textarea name="message" rows="5" required></textarea>
-
-                <button class="btn" type="submit">Send message</button>
-            </form>
+    <!--PAGE TITLE-->
+    <div class="banner">
+        <div class="blob"></div>
+        <div class="in">
+            <h1>Contact Me</h1>
+            <p>Have a question or an opportunity? Write to me.</p>
         </div>
-
     </div>
 
-</main>
 
-<!-- Footer -->
-<footer>
-    &copy; 2026 Aditi Mane
-</footer>
+    <main>
+        <div class="grid">
+
+            <!--  MY DETAILS  -->
+            <section class="card info reveal">
+                <h2>My details</h2>
+                <p><b>Email</b> aditimane2005@gmail.com</p>
+                <p><b>Phone</b> +91 9673585196</p>
+                <p><b>Location</b> Pune, Maharashtra</p>
+                <p><b>LinkedIn</b> <a href="https://www.linkedin.com/in/aditi-mane-44176034b" target="_blank" rel="noopener">linkedin.com/in/aditi-mane-44176034b</a></p>
+                <p><b>GitHub</b> <a href="#"> https://github.com/Aditimane2005</a></p>
+            </section>
+
+            <!--  MESSAGE FORM-->
+            <section class="card reveal d1">
+                <h2>Send a message</h2>
+
+                <form action="mailto:youremail@example.com" method="post" enctype="text/plain">
+                    <label for="n">Name</label>
+                    <input id="n" name="name" type="text" required>
+
+                    <label for="e">Email</label>
+                    <input id="e" name="email" type="email" required>
+
+                    <label for="m">Message</label>
+                    <textarea id="m" name="message" rows="5" required></textarea>
+
+                    <br><br>
+                    <button class="btn" type="submit">Send message</button>
+                </form>
+            </section>
+
+        </div>
+    </main>
+
+
+    <!-- ===== FOOTER ===== -->
+    <footer>&copy; 2026 Aditi Mane &middot; Made with HTML, CSS &amp; JavaScript</footer>
+
+    <!-- ===== BACK TO TOP BUTTON ===== -->
+    <button class="to-top" aria-label="Back to top">&uarr;</button>
 
 </body>
+
 </html>
